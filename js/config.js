@@ -22,145 +22,196 @@ const SITE_CONFIG = {
 
 // API站点配置
 const API_SITES = {
-    testSource: {
-        api: 'https://www.example.com/api.php/provide/vod',
-        name: '空内容测试源',
-        adult: true
+    hongniuzy: {
+        api: 'http://hongniuzy2.com/api.php/provide/vod/from/hnm3u8',
+        name: '紅牛資源'
     },
-    hongniu: {
-        api: 'https://www.hongniuzy2.com/api.php/provide/vod/',
-        name: '红牛|点播'
+    lzizy: {
+        api: 'http://cj.lziapi.com/api.php/provide/vod/from/lzm3u8',
+        name: '量子資源'
     },
-    haiwaikan: {
+    openmovie: {
+        api: 'http://vod-demo.onrender.com/pubdovod.php',
+        name: '開放電影'
+    },
+    zy1080: {
+        api: 'http://api.1080zyku.com/inc/api.php/provide/vod',
+        name: '优质资源库'
+    },
+    kan39: {
+        api: 'http://39kan.com/api.php/provide/vod',
+        name: '39影視'
+    },
+    vipmv: {
+        api: 'http://vipmv.cc/api.php/provide/vod',
+        name: '天堂资源'
+    },
+    lehootv: {
+        api: 'http://lehootv.com/api.php/provide/vod',
+        name: '乐活影视'
+    },
+    tangrenjie_1: {
+        api: 'http://tangrenjie.tv/api.php/provide/vod',
+        name: '唐人街'
+    },
+    kudian_1: {
+        api: 'http://api.kuapi.cc/api.php/provide/vod',
+        name: '酷点资源'
+    },
+    wolongzy: {
+        api: 'http://collect.wolongzyw.com/api.php/provide/vod',
+        name: '卧龙资源'
+    },
+    kudian_2: {
+        api: 'http://kudian10.com/api.php/provide/vod',
+        name: '酷点资源'
+    },
+    tangrenjie_2: {
+        api: 'http://tangrenjie.tv/api.php/provide/vod/at/xm',
+        name: '唐人街'
+    },
+    senlin: {
+        api: 'http://slapibf.com/api.php/provide/vod',
+        name: '森林资源'
+    },
+    yingku: {
+        api: 'http://api.ykapi.net/api.php/provide/vod',
+        name: '影库资源网'
+    },
+    kuaichezy: {
+        api: 'http://caiji.kczyapi.com/api.php/provide/vod/from/kcm3u8',
+        name: '快车资源'
+    },
+    tantan: {
+        api: 'http://apittzy.com/api.php/provide/vod',
+        name: '探探资源'
+    },
+    shandian_1: {
+        api: 'http://sdzyapi.com/api.php/provide/vod/from/sdm3u8',
+        name: '閃電資源'
+    },
+    jinying: {
+        api: 'http://jyzyapi.com/api.php/provide/vod/from/jinyingm3u8',
+        name: '金鹰资源'
+    },
+    guangsu: {
+        api: 'http://api.guangsuapi.com/api.php/provide/vod/from/gsm3u8',
+        name: '光速资源'
+    },
+    aosika: {
+        api: 'http://aosikazy.com/api.php/provide/vod',
+        name: '奥斯卡资源网'
+    },
+    laoya: {
+        api: 'http://api.apilyzy.com/api.php/provide/vod',
+        name: '老鸭资源采集'
+    },
+    ukuzy: {
+        api: 'http://api.ukuapi.com/api.php/provide/vod',
+        name: 'U酷资源'
+    },
+    beidouxing: {
+        api: 'http://m3u8.bdxzyapi.com/api.php/provide/vod',
+        name: '北斗星资源'
+    },
+    yinghuazy: {
+        api: 'http://m3u8.apiyhzy.com/api.php/provide/vod',
+        name: '樱花资源网'
+    },
+    kudian_3: {
+        api: 'http://api.kuapi.cc/api.php/provide/vod',
+        name: '酷点资源'
+    },
+    shandian_2: {
+        api: 'http://sdzyapi.com/api.php/provide/vod',
+        name: '闪电资源'
+    },
+    feisuzy: {
+        api: 'http://feisuzy.com/api.php/provide/vod',
+        name: '飞速资源'
+    },
+    kuaibo: {
+        api: 'http://www.kuaibozy.com/api.php/provide/vod',
+        name: '快播资源'
+    },
+    baiduzy: {
+        api: 'http://api.apibdzy.com/api.php/provide/vod',
+        name: '百度资源'
+    },
+    aidan: {
+        api: 'http://lovedan.net/api.php/provide/vod',
+        name: '艾旦影视'
+    },
+    piaohua_movie: {
+        api: 'http://www.zzrhgg.com/api.php/provide/vod',
+        name: '飘花电影'
+    },
+    wangmin: {
+        api: 'http://prinevillesda.org/api.php/provide/vod',
+        name: '网民电影'
+    },
+    siwa: {
+        api: 'http://siwazyw.cc/api.php/provide/vod',
+        name: '丝袜资源'
+    },
+    tiankong: {
+        api: 'http://m3u8.tiankongapi.com/api.php/provide/vod/from/tkm3u8',
+        name: '天空資源'
+    },
+    haiwaikan_zy: {
+        api: 'http://haiwaikan.com/api.php/provide/vod',
+        name: '海外看資源'
+    },
+    os_haiwaikan: {
         api: 'https://haiwaikan.com/api.php/provide/vod/',
-        name: '海外看|点播'
+        name: '海外|海外看|点播🪜'
     },
-    zy360: {
+    os_360: {
         api: 'https://360zy.com/api.php/provide/vod/',
-        name: '360|点播'
+        name: '海外|360|点播'
     },
-    heimuer: {
+    os_heimuer: {
         api: 'https://www.heimuer.tv/api.php/provide/vod',
-        name: '黑木耳|点播'
+        name: '海外|黑木耳|点播'
     },
-    yeyu: {
+    os_citong: {
+        api: 'http://ys9.cttv.vip/api.php/provide/vod/',
+        name: '海外|刺桐|点播'
+    },
+    os_guanwang: {
+        api: 'http://gwcms.cttv.vip/api.php/provide/vod/',
+        name: '海外|官网|点播'
+    },
+    os_yeyu: {
         api: 'https://yyff.540734621.xyz/api.php/provide/vod/',
-        name: '业余|点播'
+        name: '海外|业余|点播'
     },
-    huawei8: {
+    os_huawei8: {
         api: 'https://hw8.live/api.php/provide/vod/',
-        name: '华为吧|点播'
+        name: '海外|华为吧|点播'
     },
-    xiaohuangren: {
+    os_xiaohuangren: {
         api: 'https://iqyi.xiaohuangrentv.com/api.php/provide/vod/',
-        name: '小黄人|点播'
+        name: '海外|小黄人|点播'
     },
-    niuniu: {
+    os_niuniu: {
         api: 'https://api.niuniuzy.me/api.php/provide/vod/',
-        name: '牛牛|点播'
+        name: '海外|牛牛|点播'
     },
-    yaya: {
+    os_yaya: {
         api: 'https://cj.yayazy.net/api.php/provide/vod/',
-        name: '丫丫|点播'
+        name: '海外|丫丫|点播'
     },
-    uku: {
+    os_uku: {
         api: 'https://api.ukuapi.com/api.php/provide/vod/',
-        name: 'U酷|点播'
+        name: '海外|U酷|点播'
     },
-    haohua: {
+    os_haohua: {
         api: 'https://hhzyapi.com/api.php/provide/vod',
-        name: '豪华|点播'
+        name: '海外|豪华|点播'
     },
-    jisu: {
-        api: 'https://jszyapi.com/api.php/provide/vod',
-        name: '极速|点播'
-    },
-    sijiu: {
-        api: 'https://49zyw.com/api.php/provide/vod/',
-        name: '四九|点播'
-    },
-    suoni: {
-        api: 'https://suoniapi.com/api.php/provide/vod/',
-        name: '索尼|点播'
-    },
-    ikun: {
-        api: 'https://ikunzyapi.com/api.php/provide/vod/',
-        name: 'ikun|点播'
-    },
-    liangzi: {
-        api: 'https://cj.lziapi.com/api.php/provide/vod/',
-        name: '量子|点播'
-    },
-    baofeng: {
-        api: 'https://bfzyapi.com/api.php/provide/vod/',
-        name: '暴风|点播'
-    },
-    feisu: {
-        api: 'https://www.feisuzyapi.com/api.php/provide/vod/',
-        name: '飞速|点播'
-    },
-    kuaikan: {
-        api: 'https://www.kuaikan-api.com/api.php/provide/vod/',
-        name: '快看|点播'
-    },
-    xiongzhang: {
-        api: 'https://xzcjz.com/api.php/provide/vod/',
-        name: '熊掌|点播'
-    },
-    kuaiche: {
-        api: 'https://caiji.kczyapi.com/api.php/provide/vod/from/kcm3u8/',
-        name: '快车|点播'
-    },
-    yinghua: {
-        api: 'https://m3u8.apiyhzy.com/api.php/provide/vod/',
-        name: '樱花|点播'
-    },
-    wolong: {
-        api: 'https://collect.wolongzyw.com/api.php/provide/vod/',
-        name: '卧龙|点播'
-    },
-    tianyi: {
-        api: 'https://www.911ysw.top/tianyi.php/provide/vod/',
-        name: '天翼|点播'
-    },
-    huya: {
-        api: 'https://www.huyaapi.com/api.php/provide/vod/',
-        name: '虎牙|点播'
-    },
-    baidu: {
-        api: 'https://api.apibdzy.com/api.php/provide/vod/',
-        name: '百度|点播'
-    },
-    piaoling: {
-        api: 'https://p2100.net/api.php/provide/vod/',
-        name: '飘零|点播'
-    },
-    wujin: {
-        api: 'https://api.wujinapi.com/api.php/provide/vod/',
-        name: '无尽|点播'
-    },
-    subo: {
-        api: 'https://subocaiji.com/api.php/provide/vod/',
-        name: '速博|点播'
-    },
-    modu: {
-        api: 'https://caiji.moduapi.cc/api.php/provide/vod/',
-        name: '魔都|点播'
-    },
-    qihu: {
-        api: 'https://caiji.qhzyapi.com/api.php/provide/vod/',
-        name: '奇虎|点播'
-    },
-    xinlang: {
-        api: 'https://api.xinlangapi.com/xinlangapi.php/provide/vod/',
-        name: '新浪|点播'
-    },
-    kuaiyun: {
-        api: 'https://www.kuaiyunzy.com/api.php/provide/vod/',
-        name: '快云|点播'
-    }
-    //ARCHIVE https://telegra.ph/APIs-08-12
-};
+    os_jisu: {
+
 // 定义合并方法
 function extendAPISites(newSites) {
     Object.assign(API_SITES, newSites);
