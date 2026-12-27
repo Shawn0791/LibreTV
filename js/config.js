@@ -226,14 +226,6 @@ const API_SITES = {
         api: 'http://cj.ffzyapi.com/api.php/provide/vod/',
         name: '海外|非凡|点播'
     },
-    os_liangzi: {
-        api: 'https://cj.lziapi.com/api.php/provide/vod/',
-        name: '海外|量子|点播'
-    },
-    os_baofeng: {
-        api: 'https://bfzyapi.com/api.php/provide/vod/',
-        name: '海外|暴风|点播'
-    },
     os_hongniu: {
         api: 'https://www.hongniuzy2.com/api.php/provide/vod/',
         name: '海外|红牛|点播'
