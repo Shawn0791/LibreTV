@@ -211,7 +211,120 @@ const API_SITES = {
         name: '海外|豪华|点播'
     },
     os_jisu: {
-
+        api: 'https://jszyapi.com/api.php/provide/vod',
+        name: '海外|极速|点播'
+    },
+    os_sijiu: {
+        api: 'https://49zyw.com/api.php/provide/vod/',
+        name: '海外|四九|点播'
+    },
+    os_suoni: {
+        api: 'https://suoniapi.com/api.php/provide/vod/',
+        name: '海外|索尼|点播'
+    },
+    os_ikun: {
+        api: 'https://ikunzyapi.com/api.php/provide/vod/',
+        name: '海外|ikun|点播'
+    },
+    os_feifan: {
+        api: 'http://cj.ffzyapi.com/api.php/provide/vod/',
+        name: '海外|非凡|点播'
+    },
+    os_liangzi: {
+        api: 'https://cj.lziapi.com/api.php/provide/vod/',
+        name: '海外|量子|点播'
+    },
+    os_baofeng: {
+        api: 'https://bfzyapi.com/api.php/provide/vod/',
+        name: '海外|暴风|点播'
+    },
+    os_hongniu: {
+        api: 'https://www.hongniuzy2.com/api.php/provide/vod/',
+        name: '海外|红牛|点播'
+    },
+    os_feisu: {
+        api: 'https://www.feisuzyapi.com/api.php/provide/vod/',
+        name: '海外|飞速|点播'
+    },
+    os_kuaikan: {
+        api: 'https://www.kuaikan-api.com/api.php/provide/vod/',
+        name: '海外|快看|点播'
+    },
+    os_xiongzhang: {
+        api: 'https://xzcjz.com/api.php/provide/vod/',
+        name: '海外|熊掌|点播'
+    },
+    os_kuaiche: {
+        api: 'https://caiji.kczyapi.com/api.php/provide/vod/from/kcm3u8/',
+        name: '海外|快车|点播'
+    },
+    os_shandian: {
+        api: 'http://sdzyapi.com/api.php/provide/vod/',
+        name: '海外|闪电|点播'
+    },
+    os_yinghua: {
+        api: 'https://m3u8.apiyhzy.com/api.php/provide/vod/',
+        name: '海外|樱花|点播'
+    },
+    os_wolong: {
+        api: 'https://collect.wolongzyw.com/api.php/provide/vod/',
+        name: '海外|卧龙|点播'
+    },
+    os_piaohua: {
+        api: 'http://www.ahjiuman.com/api.php/provide/vod/at/json',
+        name: '海外|飘花|点播'
+    },
+    os_tianyi: {
+        api: 'https://www.911ysw.top/tianyi.php/provide/vod/',
+        name: '海外|天翼|点播'
+    },
+    os_huya: {
+        api: 'https://www.huyaapi.com/api.php/provide/vod/',
+        name: '海外|虎牙|点播'
+    },
+    os_baidu: {
+        api: 'https://api.apibdzy.com/api.php/provide/vod/',
+        name: '海外|百度|点播'
+    },
+    os_piaoling: {
+        api: 'https://p2100.net/api.php/provide/vod/',
+        name: '海外|飘零|点播'
+    },
+    os_wujin: {
+        api: 'https://api.wujinapi.com/api.php/provide/vod/',
+        name: '海外|无尽|点播'
+    },
+    os_subo: {
+        api: 'https://subocaiji.com/api.php/provide/vod/',
+        name: '海外|速博|点播'
+    },
+    os_modu: {
+        api: 'https://caiji.moduapi.cc/api.php/provide/vod/',
+        name: '海外|魔都|点播'
+    },
+    os_zuidazy: {
+        api: 'http://zuidazy.me/api.php/provide/vod/',
+        name: '海外|最大|点播'
+    },
+    os_qihu: {
+        api: 'https://caiji.qhzyapi.com/api.php/provide/vod/',
+        name: '海外|奇虎|点播'
+    },
+    os_huohu: {
+        api: 'https://hhzyapi.com/api.php/provide/vod/from/hhm3u8',
+        name: '海外|火狐|点播'
+    },
+    os_xinlang: {
+        api: 'https://api.xinlangapi.com/xinlangapi.php/provide/vod/',
+        name: '海外|新浪|点播'
+    },
+    os_kuaiyun: {
+        api: 'https://www.kuaiyunzy.com/api.php/provide/vod/',
+        name: '海外|快云|点播'
+    }
+    //ARCHIVE https://telegra.ph/APIs-08-12
+};
+    
 // 定义合并方法
 function extendAPISites(newSites) {
     Object.assign(API_SITES, newSites);
