@@ -70,10 +70,6 @@ const API_SITES = {
         api: 'http://tangrenjie.tv/api.php/provide/vod/at/xm',
         name: '唐人街'
     },
-    senlin: {
-        api: 'http://slapibf.com/api.php/provide/vod',
-        name: '森林资源'
-    },
     yingku: {
         api: 'http://api.ykapi.net/api.php/provide/vod',
         name: '影库资源网'
@@ -290,10 +286,6 @@ const API_SITES = {
         api: 'https://p2100.net/api.php/provide/vod/',
         name: '海外|飘零|点播'
     },
-    os_wujin: {
-        api: 'https://api.wujinapi.com/api.php/provide/vod/',
-        name: '海外|无尽|点播'
-    },
     os_subo: {
         api: 'https://subocaiji.com/api.php/provide/vod/',
         name: '海外|速博|点播'
@@ -301,10 +293,6 @@ const API_SITES = {
     os_modu: {
         api: 'https://caiji.moduapi.cc/api.php/provide/vod/',
         name: '海外|魔都|点播'
-    },
-    os_zuidazy: {
-        api: 'http://zuidazy.me/api.php/provide/vod/',
-        name: '海外|最大|点播'
     },
     os_qihu: {
         api: 'https://caiji.qhzyapi.com/api.php/provide/vod/',
